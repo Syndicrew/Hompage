@@ -1,0 +1,43 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# Local review, caches and temporary files
+.local-review/
+graft/
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Local secrets (keep sanitized example files trackable)
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Distribution archives
+*.zip
+*.tar
+*.tar.gz
+
+# Private source documents; website images in assets/ remain trackable.
+*.pdf
+**/사업자등록증*
+**/CetificateOfBusiness*
+**/게임제작업등록증*
+**/신분증*
+
+# Original design files; publish only the selected website assets.
+SYNDICREW_logo_pack/
+*.psd
+*.psb
